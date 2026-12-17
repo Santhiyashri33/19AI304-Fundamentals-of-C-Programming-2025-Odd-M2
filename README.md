@@ -101,7 +101,8 @@ int main()
 }
 ```
 # Output:
-![Uploading {E9F3952F-2AB9-4E73-8F06-E8C7F6D988E0}.png…]()
+<img width="1320" height="762" alt="Screenshot 2026-12-17 164440" src="https://github.com/user-attachments/assets/49d54d7c-6a24-49cf-8efe-f9eb3e83bd2b" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
