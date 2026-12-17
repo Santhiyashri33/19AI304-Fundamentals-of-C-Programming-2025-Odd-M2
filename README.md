@@ -56,7 +56,53 @@
 ### Step 11:
   Stop
 # Program:
+```
+#include <stdio.h>
+
+int main()
+{
+    float math, science, english, average;
+
+    printf("Enter Math marks: ");
+    scanf("%f", &math);
+
+    printf("Enter Science marks: ");
+    scanf("%f", &science);
+
+    printf("Enter English marks: ");
+    scanf("%f", &english);
+
+    average = (math + science + english) / 3.0f;
+
+    printf("Average Marks = %.2f\n", average);
+
+    if (average >= 90.0f)
+    {
+        printf("Grade A");
+    }
+    else if (average >= 80.0f)
+    {
+        printf("Grade B");
+    }
+    else if (average >= 70.0f)
+    {
+        printf("Grade C");
+    }
+    else if (average >= 50.0f)
+    {
+        printf("Grade D");
+    }
+    else
+    {
+        printf("Grade F");
+    }
+
+    return 0;
+}
+```
 # Output:
+![Uploading {E9F3952F-2AB9-4E73-8F06-E8C7F6D988E0}.png…]()
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
